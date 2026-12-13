@@ -54,20 +54,16 @@ It's also a deliberate exercise in precision analog measurement, high-side curre
 
 ## Gallery
 
-- 3D render of the assembled board
-- PCB layout, showing the Kelvin-sensed shunt and stitched ground pour
-- Schematic
+![3D render of the assembled board](Pictures/render.png)
 
-*(Add image files to a `docs/` or `assets/` folder and reference them here, e.g. `![3D render](assets/render.png)`)*
+![PCB layout, showing the Kelvin-sensed shunt and stitched ground pour](Pictures/layout.png)
+
+![Schematic](Pictures/schematic.png)
 
 ## Design Tools
 
 - TI INA228
 - KiCad
-
-## Related Projects
-
-- ← Previous: 6S UAV Power Distribution Board
 
 ---
 
